@@ -1,0 +1,17 @@
+# Arquivos compilados do Java
+*.class
+
+# Arquivos de log
+*.log
+
+# Pastas de cache e de build
+/out/
+/build/
+/target/
+.classpath
+.project
+.settings/
+
+# Cache do Python
+__pycache__/
+*.pyc
